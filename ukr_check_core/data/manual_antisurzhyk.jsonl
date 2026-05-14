@@ -1,0 +1,43 @@
+{"avoid": "вопрос", "prefer": "питання", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "pure RU noun, no legitimate UA usage", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "вопросы", "prefer": "питання", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU plural", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "вопроса", "prefer": "питання", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU genitive sg", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "чтоби", "prefer": "щоб", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU conjunction", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "чтобы", "prefer": "щоб", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU conjunction (canonical RU spelling)", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "приглашення", "prefer": "запрошення", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU noun used in UA text", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "приглашення", "prefer": "запрошення", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU noun", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "заболів", "prefer": "захворів", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU past tense masc", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "заболіла", "prefer": "захворіла", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU past tense fem", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "заболіло", "prefer": "захворіло", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU past tense neut", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "заболіли", "prefer": "захворіли", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU past tense pl", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "заболію", "prefer": "захворію", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU future 1sg", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "заболієш", "prefer": "захворієш", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU future 2sg", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "положив", "prefer": "поклав", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU past tense masc", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "положила", "prefer": "поклала", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU past tense fem", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "положили", "prefer": "поклали", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU past tense pl", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "положу", "prefer": "покладу", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU future 1sg", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "положиш", "prefer": "покладеш", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU future 2sg", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "сама красива", "prefer": "найкрасивіша", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "wrong superlative form (calque from RU самый красивый)", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "самий красивий", "prefer": "найкрасивіший", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "wrong superlative form (calque)", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "сама лучша", "prefer": "найкраща", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "wrong superlative + RU form", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "самий лучший", "prefer": "найкращий", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "wrong superlative + RU form", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "настоящий", "prefer": "справжній", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adjective", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "настоящая", "prefer": "справжня", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adjective fem", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "настоящее", "prefer": "справжнє", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adjective neut", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "следующий", "prefer": "наступний", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adjective", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "следующая", "prefer": "наступна", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adjective fem", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "следующее", "prefer": "наступне", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adjective neut", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "предыдущий", "prefer": "попередній", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adjective", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "ужасный", "prefer": "жахливий", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adjective", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "ужасно", "prefer": "жахливо", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adverb", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "пожалуйста", "prefer": "будь ласка", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU polite word", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "конечно", "prefer": "звісно", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adverb", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "вообще", "prefer": "взагалі", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adverb", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "значит", "prefer": "значить", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU verb form (use 'отже' as discourse marker)", "confidence": 0.9, "quality_class": "AGREE"}
+{"avoid": "обязательно", "prefer": "обов'язково", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adverb", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "достаточно", "prefer": "достатньо", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adverb", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "просто-напросто", "prefer": "просто-напросто", "severity": "soft", "source": "manual:vitalinguist", "source_detail": "leave; this is a borrowed idiom both langs share", "confidence": 0.3, "quality_class": "AGREE"}
+{"avoid": "наверное", "prefer": "напевно", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU adverb", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "может бути", "prefer": "може бути", "severity": "moderate", "source": "manual:vitalinguist", "source_detail": "RU 'может' instead of UA 'може'", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "должен бути", "prefer": "повинен бути", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU modal", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "получив", "prefer": "отримав", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU past tense masc", "confidence": 0.95, "quality_class": "AGREE"}
+{"avoid": "получила", "prefer": "отримала", "severity": "strict", "source": "manual:vitalinguist", "source_detail": "RU past tense fem", "confidence": 0.95, "quality_class": "AGREE"}

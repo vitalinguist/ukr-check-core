@@ -1,0 +1,18 @@
+[project]
+name = "ukr-check-core"
+version = "0.2.0"
+description = "Shared core for Ukrainian language checking. Used by ua.vitalinguist.com (human checker), xcit.in (UMI diagnostic), and ukr.vitalinguist.com (AI-friendly MCP/REST). Each surface formats its own way; the data and matching logic live here."
+requires-python = ">=3.11"
+dependencies = [
+    "pymorphy3 >=2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ukr_check_core"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"ukr_check_core/data/manual_antisurzhyk.jsonl" = "ukr_check_core/data/manual_antisurzhyk.jsonl"
