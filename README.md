@@ -35,12 +35,18 @@ matches = find_calques("На протязі дня я заболів.")
 
 The matcher loads from two JSONL files:
 
-1. **Book corpus** (optional, ~3k validator-AGREE pairs) — Сербенська's
-   *Антисуржик*, Караванський, Антоненко-Давидович. Loaded from
-   `/srv/ukr-vital/citation/eval/28b_grounded_calques_cleaned.jsonl`
-   by default (override with `UKR_CHECK_DATA_DIR` env var). The file
-   contains a `quality_class` field — only `AGREE` entries are loaded
-   to drop hallucinated suggestions like Karavansky's `найти → находить`.
+1. **Book corpus** (optional, ~1.6k validator-AGREE pairs) — Сербенська's
+   *Антисуржик* + Антоненко-Давидович *Як ми говоримо*. Loaded from
+   `/srv/ukr-vital/citation/eval/28b_grounded_calques_cleaned.jsonl` by
+   default (override with `UKR_CHECK_DATA_DIR` env var). The file
+   contains a `quality_class` field — only `AGREE` entries are loaded.
+
+   **Karavansky entries (his 2016 RU→UA dictionary and *Секрети
+   української мови*) are explicitly excluded.** His RU-headword
+   structure required a cascade of carve-outs (no lemma-indexing, OCR
+   errors, 58% non-AGREE per validator) that hurt signal-to-noise.
+   Сербенська + Антоненко-Давидович + the manual list below cover the
+   high-value russianisms cleanly.
 
 2. **Manual antisurzhyk list** (bundled, 43+ pairs) — high-confidence
    russianisms with no legitimate UA usage (e.g. `вопрос → питання`,

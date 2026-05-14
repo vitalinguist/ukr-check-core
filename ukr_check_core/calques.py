@@ -70,6 +70,19 @@ def _build_indices() -> None:
             if not phrase or len(phrase) < 2 or not r.get("prefer"):
                 n_skipped += 1
                 continue
+            # Drop ALL Karavansky-authored entries (both his 2016
+            # RU→UA dictionary and *Секрети української мови*). His
+            # RU→UA dictionary structure required a stream of carve-outs
+            # (no lemma-indexing for RU homonyms; OCR errors producing
+            # "найти → находить"; 58% of rows non-AGREE per validator).
+            # Net signal-to-noise wasn't worth the cumulative special
+            # cases. Сербенська + Антоненко-Давидович + the manual
+            # vitalinguist list cover the high-value russianisms cleanly.
+            # Decision: 2026-05-14.
+            src_str = (r.get("source") or "")
+            if src_str.startswith("karavansky") or src_str.startswith("karavanskyi"):
+                n_skipped += 1
+                continue
             # Quality gate: drop rows whose validator-assigned class isn't
             # 'AGREE'. The cleaned-corpus file still contains:
             #   PREFER_FP        — the *suggested* replacement is itself a
